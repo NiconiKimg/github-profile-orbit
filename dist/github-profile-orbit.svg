@@ -357,7 +357,7 @@
         <tspan class="bullet-sep"> • </tspan>
         <tspan>Primary: TypeScript</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>11 Repositories</tspan>
+        <tspan>12 Repositories</tspan>
       </text>
 
       <!-- Metric Pills on the right (if enabled) -->
@@ -371,7 +371,7 @@
         <!-- Commits Pill -->
         <rect x="88" y="0" width="80" height="36" rx="8" class="metric-pill-bg" />
         <text x="128" y="16" text-anchor="middle" class="metric-label">COMMITS</text>
-        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 225</text>
+        <text x="128" y="30" text-anchor="middle" class="metric-val">⚡ 227</text>
 
         <!-- Forks Pill -->
         <rect x="176" y="0" width="76" height="36" rx="8" class="metric-pill-bg" />
@@ -521,23 +521,67 @@
                 <line
                   x1="382.19"
                   y1="331.25"
-                  x2="394.06"
-                  y2="470"
+                  x2="407.15"
+                  y2="418.52"
                   stroke="#3178c6"
                   stroke-width="0.8"
                   stroke-dasharray="2, 3"
-                  opacity="0.25"
+                  opacity="0.34"
                 />
               
                 <line
-                  x1="456.7"
-                  y1="202.3"
-                  x2="365.7"
-                  y2="161"
+                  x1="382.19"
+                  y1="331.25"
+                  x2="252.78"
+                  y2="224.06"
+                  stroke="#3178c6"
+                  stroke-width="0.8"
+                  stroke-dasharray="2, 3"
+                  opacity="0.20"
+                />
+              
+                <line
+                  x1="382.19"
+                  y1="331.25"
+                  x2="647.22"
+                  y2="335.94"
+                  stroke="#3178c6"
+                  stroke-width="0.8"
+                  stroke-dasharray="2, 3"
+                  opacity="0.15"
+                />
+              
+                <line
+                  x1="441"
+                  y1="202.5"
+                  x2="591.39"
+                  y2="247.85"
                   stroke="#64748B"
                   stroke-width="0.8"
                   stroke-dasharray="2, 3"
-                  opacity="0.32"
+                  opacity="0.22"
+                />
+              
+                <line
+                  x1="407.15"
+                  y1="418.52"
+                  x2="252.78"
+                  y2="224.06"
+                  stroke="#3178c6"
+                  stroke-width="0.8"
+                  stroke-dasharray="2, 3"
+                  opacity="0.15"
+                />
+              
+                <line
+                  x1="407.15"
+                  y1="418.52"
+                  x2="647.22"
+                  y2="335.94"
+                  stroke="#3178c6"
+                  stroke-width="0.8"
+                  stroke-dasharray="2, 3"
+                  opacity="0.15"
                 />
               </g>
       
@@ -568,7 +612,7 @@
     
       <g class="planet-nodes">
         <g class="">
-          <g transform="translate(517, 319.9)">
+          <g transform="translate(528.29, 313.1)">
             <circle cx="0" cy="0" r="21.2" fill="none" stroke="#b07219" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -578,7 +622,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(536.1, 336.3)">
+          <g transform="translate(548.7, 326.7)">
             <text
               x="0"
               y="0"
@@ -630,7 +674,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(456.7, 202.3)">
+          <g transform="translate(441, 202.5)">
             <circle cx="0" cy="0" r="14.2" fill="none" stroke="#64748B" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -640,11 +684,11 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(458.0, 186.2)">
+          <g transform="translate(439.2, 186.4)">
             <text
               x="0"
               y="0"
-              text-anchor="start"
+              text-anchor="end"
               class="repo-label"
             >
               NiconiKimg
@@ -652,7 +696,7 @@
             <text
               x="0"
               y="11"
-              text-anchor="start"
+              text-anchor="end"
               class="repo-sub"
             >
               Markdown
@@ -662,6 +706,37 @@
       
         <g class="">
           <g transform="translate(407.15, 418.52)">
+            <circle cx="0" cy="0" r="14.2" fill="none" stroke="#3178c6" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
+            
+            
+            <circle cx="0" cy="0" r="10.2" fill="#3178c6" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="8.2" fill="#3178c6" />
+            <circle cx="0" cy="0" r="2.8699999999999997" fill="#FFFFFF" opacity="0.6" />
+          </g>
+
+          <!-- Typographic Label -->
+          <g transform="translate(402.7, 438.0)">
+            <text
+              x="0"
+              y="0"
+              text-anchor="end"
+              class="repo-label"
+            >
+              parque-de-la-cos…
+            </text>
+            <text
+              x="0"
+              y="11"
+              text-anchor="end"
+              class="repo-sub"
+            >
+              TypeScript
+            </text>
+          </g>
+        </g>
+      
+        <g class="">
+          <g transform="translate(348.6, 154.2)">
             <circle cx="0" cy="0" r="14.2" fill="none" stroke="#dea584" stroke-width="0.8" opacity="0.45" filter="url(#stellar-glow)" class="pulsar-glow" />
             
             
@@ -671,7 +746,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(402.7, 438.0)">
+          <g transform="translate(339.1, 141.4)">
             <text
               x="0"
               y="0"
@@ -692,7 +767,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(365.7, 161)">
+          <g transform="translate(591.39, 247.85)">
             
             
             
@@ -702,11 +777,11 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(357.7, 148.7)">
+          <g transform="translate(604.8, 243.8)">
             <text
               x="0"
               y="0"
-              text-anchor="end"
+              text-anchor="start"
               class="repo-label"
             >
               shopping-paseo-d…
@@ -714,41 +789,10 @@
             <text
               x="0"
               y="11"
-              text-anchor="end"
+              text-anchor="start"
               class="repo-sub"
             >
               Markdown
-            </text>
-          </g>
-        </g>
-      
-        <g class="">
-          <g transform="translate(586.6, 261.1)">
-            
-            
-            
-            <circle cx="0" cy="0" r="8.8" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="6.8" fill="#3572A5" />
-            <circle cx="0" cy="0" r="2.38" fill="#FFFFFF" opacity="0.6" />
-          </g>
-
-          <!-- Typographic Label -->
-          <g transform="translate(600.3, 258.2)">
-            <text
-              x="0"
-              y="0"
-              text-anchor="start"
-              class="repo-label"
-            >
-              gcp-data-enginee…
-            </text>
-            <text
-              x="0"
-              y="11"
-              text-anchor="start"
-              class="repo-sub"
-            >
-              Python
             </text>
           </g>
         </g>
@@ -758,13 +802,44 @@
             
             
             
+            <circle cx="0" cy="0" r="8.8" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="6.8" fill="#3572A5" />
+            <circle cx="0" cy="0" r="2.38" fill="#FFFFFF" opacity="0.6" />
+          </g>
+
+          <!-- Typographic Label -->
+          <g transform="translate(390.2, 488.2)">
+            <text
+              x="0"
+              y="0"
+              text-anchor="end"
+              class="repo-label"
+            >
+              gcp-data-enginee…
+            </text>
+            <text
+              x="0"
+              y="11"
+              text-anchor="end"
+              class="repo-sub"
+            >
+              Python
+            </text>
+          </g>
+        </g>
+      
+        <g class="">
+          <g transform="translate(252.78, 224.06)">
+            
+            
+            
             <circle cx="0" cy="0" r="8.8" fill="#3178c6" opacity="0.25" filter="url(#stellar-glow)" />
             <circle cx="0" cy="0" r="6.8" fill="#3178c6" />
             <circle cx="0" cy="0" r="2.38" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(390.2, 488.2)">
+          <g transform="translate(239.5, 219.3)">
             <text
               x="0"
               y="0"
@@ -785,7 +860,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(276.1, 115.4)">
+          <g transform="translate(505.94, 105)">
             
             
             
@@ -795,11 +870,11 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(266.1, 104.9)">
+          <g transform="translate(510.1, 90.9)">
             <text
               x="0"
               y="0"
-              text-anchor="end"
+              text-anchor="start"
               class="repo-label"
             >
               Genetic-Algorith…
@@ -807,7 +882,7 @@
             <text
               x="0"
               y="11"
-              text-anchor="end"
+              text-anchor="start"
               class="repo-sub"
             >
               Python
@@ -816,7 +891,7 @@
         </g>
       
         <g class="">
-          <g transform="translate(675.6, 216.1)">
+          <g transform="translate(647.22, 335.94)">
             
             
             
@@ -826,7 +901,7 @@
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(688.4, 211.5)">
+          <g transform="translate(660.0, 344.6)">
             <text
               x="0"
               y="0"
@@ -845,75 +920,44 @@
             </text>
           </g>
         </g>
-      
-        <g class="drift-node-a">
-          <g transform="translate(120.1, 144.2)">
-            
-            <circle cx="0" cy="0" r="8.129999999999999" fill="none" stroke="var(--color-text-muted)" stroke-width="0.6" stroke-dasharray="2, 2" opacity="0.4" />
-            
-            <circle cx="0" cy="0" r="7.13" fill="#7355dd" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="5.13" fill="#7355dd" />
-            <circle cx="0" cy="0" r="1.7954999999999999" fill="#FFFFFF" opacity="0.6" />
-          </g>
-
-          <!-- Typographic Label -->
-          <g transform="translate(120.1, 163.3)">
-            <text
-              x="0"
-              y="0"
-              text-anchor="middle"
-              class="repo-label"
-            >
-              CookingSharp
-            </text>
-            <text
-              x="0"
-              y="11"
-              text-anchor="middle"
-              class="repo-sub"
-            >
-              C#
-            </text>
-          </g>
-        </g>
       </g>
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="307.6" height="6" rx="2" fill="#3178c6" /><rect x="341.1" y="502" width="155.5" height="6" rx="2" fill="#dea584" /><rect x="498.1" y="502" width="150.5" height="6" rx="2" fill="#7355dd" /><rect x="650.1" y="502" width="66.9" height="6" rx="2" fill="#f1e05a" /><rect x="718.5" y="502" width="58.5" height="6" rx="2" fill="#3572A5" />
+      <rect x="32.0" y="502" width="361.2" height="6" rx="2" fill="#3178c6" /><rect x="394.7" y="502" width="138.8" height="6" rx="2" fill="#dea584" /><rect x="534.9" y="502" width="134.6" height="6" rx="2" fill="#7355dd" /><rect x="671.0" y="502" width="60.2" height="6" rx="2" fill="#f1e05a" /><rect x="732.7" y="502" width="51.8" height="6" rx="2" fill="#3572A5" />
 
       <!-- Legend Items -->
       
         <g transform="translate(32.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#3178c6" />
-          <text x="14" y="8" class="legend-text">TypeScript <tspan class="legend-pct">36.8%</tspan></text>
+          <text x="14" y="8" class="legend-text">TypeScript <tspan class="legend-pct">43.2%</tspan></text>
         </g>
       
         <g transform="translate(157.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#dea584" />
-          <text x="14" y="8" class="legend-text">Rust <tspan class="legend-pct">18.6%</tspan></text>
+          <text x="14" y="8" class="legend-text">Rust <tspan class="legend-pct">16.6%</tspan></text>
         </g>
       
         <g transform="translate(247.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#7355dd" />
-          <text x="14" y="8" class="legend-text">C# <tspan class="legend-pct">18%</tspan></text>
+          <text x="14" y="8" class="legend-text">C# <tspan class="legend-pct">16.1%</tspan></text>
         </g>
       
         <g transform="translate(337.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#f1e05a" />
-          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">8%</tspan></text>
+          <text x="14" y="8" class="legend-text">JavaScript <tspan class="legend-pct">7.2%</tspan></text>
         </g>
       
         <g transform="translate(462.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#3572A5" />
-          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">7%</tspan></text>
+          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">6.2%</tspan></text>
         </g>
       
 
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-25
+          ✦ github-profile-orbit • 2026-12-26
         </text>
       </g>
     </g>
